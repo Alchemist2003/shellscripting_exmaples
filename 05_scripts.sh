@@ -1,0 +1,6 @@
+var="This is some text for studying strings"
+echo "length of this is ${#var}"
+echo "To uppercase...${var^^}"
+echo "To lowercase...${var,,}"
+echo "${var/strings/string}"
+echo "${var:0:5}"
